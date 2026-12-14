@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreatorFlow AI Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 25px;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin: 0;
+        }
+
+        .logout {
+            background: #ef4444;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .welcome {
+            margin: 35px 0;
+        }
+
+        .tools {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h2 {
+            color: #38bdf8;
+        }
+
+        .card p {
+            color: #cbd5e1;
+        }
+
+        .status {
+            color: #fbbf24;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CreatorFlow AI 🚀</h1>
+        <a href="/logout" class="logout">Logout</a>
+    </header>
+
+    <section class="welcome">
+        <h2>Welcome to CreatorFlow AI!</h2>
+        <p>Your personal AI video editing workspace.</p>
+    </section>
+
+    <section class="tools">
+
+        <div class="card">
+            <h2>🎬 Video Upload</h2>
+            <p>Upload your videos for editing.</p>
+            <span class="status">Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <h2>👤 Face Detection</h2>
+            <p>AI-powered face detection.</p>
+            <span class="status">Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <h2>🎙️ Voice Detection</h2>
+            <p>Detect important voice moments.</p>
+            <span class="status">Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <h2>🎵 Beat Sync</h2>
+            <p>Match video cuts with music beats.</p>
+            <span class="status">Coming Soon</span>
+        </div>
+
+        <div class="card">
+            <h2>✨ Auto Editing</h2>
+            <p>Create cinematic video edits.</p>
+            <span class="status">Coming Soon</span>
+        </div>
+
+    </section>
+
+</body>
+</html>
