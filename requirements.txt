@@ -1,5 +1,4 @@
-opencv-python-headless
-moviepy
-numpy
+Flask
 gunicorn
-flask
+opencv-python-headless
+pytesseract
